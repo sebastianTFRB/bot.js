@@ -1,0 +1,23 @@
+{
+  "name": "chat-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@langchain/google-genai": "^0.2.18",
+    "@whiskeysockets/baileys": "^6.7.20",
+    "dotenv": "^17.2.3",
+    "faiss-node": "^0.5.1",
+    "fs-extra": "^11.3.2",
+    "langchain": "^0.3.35",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
